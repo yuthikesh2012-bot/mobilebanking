@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Dark slate theme tones -->
+    <color name="colorBackground">#020617</color>
+    <color name="colorPrimary">#0ea5e9</color>
+    <color name="colorAccent">#22d3ee</color>
+    <color name="statusBarColor">#020617</color>
+    <color name="navigationBarColor">#020617</color>
+</resources>
